@@ -1,0 +1,101 @@
+{
+  "_comment": "Knowledge base the recommender reasons over. `series` drives gap-fill (missing volumes of series you own). `authorWorks` drives same-author recs (notable books by authors you read). `related` drives lookalike recs (new authors that fit a genre). Extend this freely; the engine ignores anything you already own.",
+  "series": [
+    { "name": "The Expanse", "author": "James S.A. Corey", "genres": ["scifi"], "volumes": [
+      [1, "Leviathan Wakes"], [2, "Caliban's War"], [3, "Abaddon's Gate"], [4, "Cibola Burn"],
+      [5, "Nemesis Games"], [6, "Babylon's Ashes"], [7, "Persepolis Rising"], [8, "Tiamat's Wrath"],
+      [9, "Leviathan Falls"] ] },
+    { "name": "The Century Trilogy", "author": "Ken Follett", "genres": ["historical-fiction"], "volumes": [
+      [1, "Fall of Giants"], [2, "Winter of the World"], [3, "Edge of Eternity"] ] },
+    { "name": "Kingsbridge", "author": "Ken Follett", "genres": ["historical-fiction"], "volumes": [
+      [-1, "The Evening and the Morning"], [1, "The Pillars of the Earth"], [2, "World Without End"],
+      [3, "A Column of Fire"], [4, "The Armor of Light"] ] },
+    { "name": "Red Rising", "author": "Pierce Brown", "genres": ["scifi"], "volumes": [
+      [1, "Red Rising"], [2, "Golden Son"], [3, "Morning Star"], [4, "Iron Gold"], [5, "Dark Age"],
+      [6, "Light Bringer"] ] },
+    { "name": "Cicero", "author": "Robert Harris", "genres": ["historical-fiction"], "volumes": [
+      [1, "Imperium"], [2, "Conspirata"], [3, "Dictator"] ] },
+    { "name": "Marcus Ryker", "author": "Joel C. Rosenberg", "genres": ["espionage", "thriller"], "volumes": [
+      [1, "The Kremlin Conspiracy"], [2, "The Persian Gamble"], [3, "The Jerusalem Assassin"],
+      [4, "The Beirut Protocol"], [5, "The Libyan Diversion"] ] },
+    { "name": "The Wheel of Time", "author": "Robert Jordan", "genres": ["fantasy"], "volumes": [
+      [1, "The Eye of the World"], [2, "The Great Hunt"], [3, "The Dragon Reborn"],
+      [4, "The Shadow Rising"], [5, "The Fires of Heaven"], [6, "Lord of Chaos"], [7, "A Crown of Swords"] ] },
+    { "name": "The Stormlight Archive", "author": "Brandon Sanderson", "genres": ["fantasy"], "volumes": [
+      [1, "The Way of Kings"], [2, "Words of Radiance"], [3, "Oathbringer"], [4, "Rhythm of War"],
+      [5, "Wind and Truth"] ] },
+    { "name": "Dune", "author": "Frank Herbert", "genres": ["scifi"], "volumes": [
+      [1, "Dune"], [2, "Dune Messiah"], [3, "Children of Dune"], [4, "God Emperor of Dune"],
+      [5, "Heretics of Dune"], [6, "Chapterhouse: Dune"] ] },
+    { "name": "Silo", "author": "Hugh Howey", "genres": ["scifi"], "volumes": [
+      [1, "Wool"], [2, "Shift"], [3, "Dust"] ] },
+    { "name": "Children of Time", "author": "Adrian Tchaikovsky", "genres": ["scifi"], "volumes": [
+      [1, "Children of Time"], [2, "Children of Ruin"], [3, "Children of Memory"] ] },
+    { "name": "Expeditionary Force", "author": "Craig Alanson", "genres": ["scifi", "military-thriller"], "volumes": [
+      [1, "Columbus Day"], [2, "SpecOps"], [3, "Paradise"], [4, "Black Ops"], [5, "Zero Hour"],
+      [6, "Mavericks"], [7, "Renegades"], [8, "Armageddon"], [9, "Valkyrie"] ] },
+    { "name": "The Witcher", "author": "Andrzej Sapkowski", "genres": ["fantasy"], "volumes": [
+      [1, "The Last Wish"], [2, "Sword of Destiny"], [3, "Blood of Elves"], [4, "Time of Contempt"],
+      [5, "Baptism of Fire"] ] },
+    { "name": "Terminal List", "author": "Jack Carr", "genres": ["military-thriller"], "volumes": [
+      [1, "The Terminal List"], [2, "True Believer"], [3, "Savage Son"], [4, "The Devil's Hand"],
+      [5, "In the Blood"], [6, "Only the Dead"], [7, "Red Sky Mourning"] ] },
+    { "name": "Orphan X", "author": "Gregg Hurwitz", "genres": ["thriller"], "volumes": [
+      [1, "Orphan X"], [2, "The Nowhere Man"], [3, "Hellbent"], [4, "Out of the Dark"],
+      [5, "Into the Fire"], [6, "Prodigal Son"], [7, "Dark Horse"], [8, "The Last Orphan"],
+      [9, "Lone Wolf"], [10, "Nemesis"] ] },
+    { "name": "Mitch Rapp", "author": "Vince Flynn", "genres": ["espionage", "military-thriller"], "volumes": [
+      [1, "American Assassin"], [2, "Kill Shot"], [3, "Transfer of Power"], [4, "The Third Option"],
+      [5, "Separation of Power"], [6, "Executive Power"], [7, "Memorial Day"], [8, "Consent to Kill"],
+      [9, "Act of Treason"], [10, "Protect and Defend"], [11, "Extreme Measures"], [12, "Pursuit of Honor"],
+      [13, "The Last Man"], [14, "The Survivor"] ] }
+  ],
+  "authorWorks": {
+    "Brandon Sanderson": [
+      { "title": "Mistborn: The Final Empire", "series": "Mistborn", "genres": ["fantasy"], "reason": "Sanderson's other flagship series; you own all of Stormlight but no Mistborn." }
+    ],
+    "Joe Abercrombie": [
+      { "title": "Best Served Cold", "genres": ["fantasy"], "reason": "Standalone in the First Law world after the original trilogy." },
+      { "title": "A Little Hatred", "series": "The Age of Madness", "genres": ["fantasy"], "reason": "Next First Law trilogy; you finished the original three." }
+    ],
+    "Blake Crouch": [
+      { "title": "Upgrade", "genres": ["scifi"], "reason": "His latest high-concept thriller after Recursion and Dark Matter." }
+    ],
+    "James Clavell": [
+      { "title": "Tai-Pan", "series": "The Asian Saga", "genres": ["historical-fiction"], "reason": "More Asian Saga after Shogun and Gai-Jin." },
+      { "title": "Noble House", "series": "The Asian Saga", "genres": ["historical-fiction"], "reason": "The fan-favorite Asian Saga doorstopper." }
+    ],
+    "James A. Michener": [
+      { "title": "Hawaii", "genres": ["historical-fiction"], "reason": "Sweeping multi-generational epic like The Source." },
+      { "title": "Texas", "genres": ["historical-fiction"], "reason": "Another Michener saga in the same mold." }
+    ],
+    "Robert Harris": [
+      { "title": "Fatherland", "genres": ["historical-fiction", "thriller"], "reason": "His breakout alternate-history thriller." },
+      { "title": "Conclave", "genres": ["thriller"], "reason": "Tight Vatican thriller, recently filmed." }
+    ],
+    "Bernard Cornwell": [
+      { "title": "The Last Kingdom", "series": "The Saxon Stories", "genres": ["historical-fiction"], "reason": "His most popular series; natural pivot from The Winter King." }
+    ],
+    "Mark Greaney": [
+      { "title": "The Gray Man", "series": "Court Gentry", "genres": ["military-thriller"], "reason": "Greaney's own franchise; you read his Clancy continuations." }
+    ],
+    "Andy Weir": [
+      { "title": "The Martian", "genres": ["scifi"], "reason": "His debut, in case you don't already have it." }
+    ]
+  },
+  "related": [
+    { "title": "The Eye of the World", "author": "Robert Jordan", "genres": ["fantasy"], "reason": "Start The Wheel of Time properly — you own only books 3 and 5." },
+    { "title": "Hyperion", "author": "Dan Simmons", "genres": ["scifi"], "reason": "Already owned — skipped if present." },
+    { "title": "The Lies of Locke Lamora", "author": "Scott Lynch", "genres": ["fantasy"], "reason": "Heist-driven epic fantasy for First Law / ASOIAF readers." },
+    { "title": "The Name of the Wind", "author": "Patrick Rothfuss", "genres": ["fantasy"], "reason": "Cornerstone epic fantasy if you somehow missed it." },
+    { "title": "The Blade Itself", "author": "Joe Abercrombie", "genres": ["fantasy"], "reason": "Owned — skipped if present." },
+    { "title": "Old Man's War", "author": "John Scalzi", "genres": ["scifi", "military-thriller"], "reason": "Accessible military SF in the Expeditionary Force / Expanse lane." },
+    { "title": "A Fire Upon the Deep", "author": "Vernor Vinge", "genres": ["scifi"], "reason": "Big-idea space opera for Hyperion / Three-Body fans." },
+    { "title": "The Splendid and the Vile", "author": "Erik Larson", "genres": ["nonfiction"], "reason": "Narrative WWII history pairing with your Wouk/Follett shelf." },
+    { "title": "SPQR: A History of Ancient Rome", "author": "Mary Beard", "genres": ["nonfiction"], "reason": "Companion to Emperor of Rome." },
+    { "title": "Nexus", "author": "Yuval Noah Harari", "genres": ["nonfiction"], "reason": "His latest, after Sapiens." },
+    { "title": "I Am Pilgrim", "author": "Terry Hayes", "genres": ["espionage", "thriller"], "reason": "Epic standalone spy thriller for the Rapp/Ryker crowd." },
+    { "title": "The Power of the Dog", "author": "Don Winslow", "genres": ["thriller"], "reason": "Sprawling crime epic for Clancy/Carr readers." },
+    { "title": "11/22/63", "author": "Stephen King", "genres": ["scifi", "historical-fiction"], "reason": "King time-travel epic, in case it's not on the shelf." }
+  ]
+}

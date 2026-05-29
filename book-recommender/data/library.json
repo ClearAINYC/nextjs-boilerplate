@@ -1,0 +1,2634 @@
+{
+  "updatedAt": "2026-05-29",
+  "books": [
+    {
+      "id": "stephen-king__pet-sematary",
+      "title": "Pet Sematary",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__the-green-mile",
+      "title": "The Green Mile",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__under-the-dome",
+      "title": "Under the Dome",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__billy-summers",
+      "title": "Billy Summers",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__it",
+      "title": "It",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__later",
+      "title": "Later",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__fairy-tale",
+      "title": "Fairy Tale",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__dreamcatcher",
+      "title": "Dreamcatcher",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__firestarter",
+      "title": "Firestarter",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__the-tommyknockers",
+      "title": "The Tommyknockers",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__desperation",
+      "title": "Desperation",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__needful-things",
+      "title": "Needful Things",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__the-dead-zone",
+      "title": "The Dead Zone",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__you-like-it-darker",
+      "title": "You Like It Darker",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__carrie",
+      "title": "Carrie",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__mr-mercedes",
+      "title": "Mr. Mercedes",
+      "author": "Stephen King",
+      "series": "Bill Hodges",
+      "seriesNumber": 1,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__finders-keepers",
+      "title": "Finders Keepers",
+      "author": "Stephen King",
+      "series": "Bill Hodges",
+      "seriesNumber": 2,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__holly",
+      "title": "Holly",
+      "author": "Stephen King",
+      "series": "Holly Gibney",
+      "seriesNumber": 3,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__the-talisman",
+      "title": "The Talisman",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "stephen-king__sleeping-beauties",
+      "title": "Sleeping Beauties",
+      "author": "Stephen King",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "joel-c-rosenberg__the-kremlin-conspiracy",
+      "title": "The Kremlin Conspiracy",
+      "author": "Joel C. Rosenberg",
+      "series": "Marcus Ryker",
+      "seriesNumber": 1,
+      "genres": [
+        "espionage",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "joel-c-rosenberg__the-jerusalem-assassin",
+      "title": "The Jerusalem Assassin",
+      "author": "Joel C. Rosenberg",
+      "series": "Marcus Ryker",
+      "seriesNumber": 3,
+      "genres": [
+        "espionage",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "joel-c-rosenberg__the-beirut-protocol",
+      "title": "The Beirut Protocol",
+      "author": "Joel C. Rosenberg",
+      "series": "Marcus Ryker",
+      "seriesNumber": 4,
+      "genres": [
+        "espionage",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__win",
+      "title": "Win",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__don-t-let-go",
+      "title": "Don't Let Go",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__no-second-chance",
+      "title": "No Second Chance",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__stay-close",
+      "title": "Stay Close",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__six-years",
+      "title": "Six Years",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__run-away",
+      "title": "Run Away",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__missing-you",
+      "title": "Missing You",
+      "author": "Harlan Coben",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__the-boy-from-the-woods",
+      "title": "The Boy from the Woods",
+      "author": "Harlan Coben",
+      "series": "Wilde",
+      "seriesNumber": 1,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "harlan-coben__the-match",
+      "title": "The Match",
+      "author": "Harlan Coben",
+      "series": "Wilde",
+      "seriesNumber": 2,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "graham-hancock__fingerprints-of-the-gods",
+      "title": "Fingerprints of the Gods",
+      "author": "Graham Hancock",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "timothy-zahn__heir-to-the-empire",
+      "title": "Heir to the Empire",
+      "author": "Timothy Zahn",
+      "series": "Star Wars: The Thrawn Trilogy",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__the-pillars-of-the-earth",
+      "title": "The Pillars of the Earth",
+      "author": "Ken Follett",
+      "series": "Kingsbridge",
+      "seriesNumber": 1,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__world-without-end",
+      "title": "World Without End",
+      "author": "Ken Follett",
+      "series": "Kingsbridge",
+      "seriesNumber": 2,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__a-column-of-fire",
+      "title": "A Column of Fire",
+      "author": "Ken Follett",
+      "series": "Kingsbridge",
+      "seriesNumber": 3,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__the-armor-of-light",
+      "title": "The Armor of Light",
+      "author": "Ken Follett",
+      "series": "Kingsbridge",
+      "seriesNumber": 4,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__circle-of-days",
+      "title": "Circle of Days",
+      "author": "Ken Follett",
+      "series": "Kingsbridge",
+      "seriesNumber": 0,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__edge-of-eternity",
+      "title": "Edge of Eternity",
+      "author": "Ken Follett",
+      "series": "The Century Trilogy",
+      "seriesNumber": 3,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__triple",
+      "title": "Triple",
+      "author": "Ken Follett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__hornet-flight",
+      "title": "Hornet Flight",
+      "author": "Ken Follett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__a-dangerous-fortune",
+      "title": "A Dangerous Fortune",
+      "author": "Ken Follett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__a-place-called-freedom",
+      "title": "A Place Called Freedom",
+      "author": "Ken Follett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__night-over-water",
+      "title": "Night Over Water",
+      "author": "Ken Follett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ken-follett__jackdaws",
+      "title": "Jackdaws",
+      "author": "Ken Follett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-brown__deception-point",
+      "title": "Deception Point",
+      "author": "Dan Brown",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-brown__origin",
+      "title": "Origin",
+      "author": "Dan Brown",
+      "series": "Robert Langdon",
+      "seriesNumber": 5,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-brown__the-secret-of-secrets",
+      "title": "The Secret of Secrets",
+      "author": "Dan Brown",
+      "series": "Robert Langdon",
+      "seriesNumber": 6,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "jack-carr__the-terminal-list",
+      "title": "The Terminal List",
+      "author": "Jack Carr",
+      "series": "Terminal List",
+      "seriesNumber": 1,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "jack-carr__savage-son",
+      "title": "Savage Son",
+      "author": "Jack Carr",
+      "series": "Terminal List",
+      "seriesNumber": 3,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "jack-carr__the-devil-s-hand",
+      "title": "The Devil's Hand",
+      "author": "Jack Carr",
+      "series": "Terminal List",
+      "seriesNumber": 4,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "jack-carr__red-sky-mourning",
+      "title": "Red Sky Mourning",
+      "author": "Jack Carr",
+      "series": "Terminal List",
+      "seriesNumber": 7,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "andrzej-sapkowski__the-last-wish",
+      "title": "The Last Wish",
+      "author": "Andrzej Sapkowski",
+      "series": "The Witcher",
+      "seriesNumber": 1,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "andy-weir__artemis",
+      "title": "Artemis",
+      "author": "Andy Weir",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "andy-weir__project-hail-mary",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "andy-weir__the-martian",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "isaac-asimov__foundation",
+      "title": "Foundation",
+      "author": "Isaac Asimov",
+      "series": "Foundation",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "isaac-asimov__foundation-and-empire",
+      "title": "Foundation and Empire",
+      "author": "Isaac Asimov",
+      "series": "Foundation",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "isaac-asimov__second-foundation",
+      "title": "Second Foundation",
+      "author": "Isaac Asimov",
+      "series": "Foundation",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "isaac-asimov__foundation-and-earth",
+      "title": "Foundation and Earth",
+      "author": "Isaac Asimov",
+      "series": "Foundation",
+      "seriesNumber": 5,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "isaac-asimov__prelude-to-foundation",
+      "title": "Prelude to Foundation",
+      "author": "Isaac Asimov",
+      "series": "Foundation",
+      "seriesNumber": -2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "isaac-asimov__forward-the-foundation",
+      "title": "Forward the Foundation",
+      "author": "Isaac Asimov",
+      "series": "Foundation",
+      "seriesNumber": -1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "don-bentley__tom-clancy-target-acquired",
+      "title": "Tom Clancy: Target Acquired",
+      "author": "Don Bentley",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "alexandre-dumas__the-count-of-monte-cristo",
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "classic"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "frank-herbert__dune",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "series": "Dune",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "frank-herbert__dune-messiah",
+      "title": "Dune Messiah",
+      "author": "Frank Herbert",
+      "series": "Dune",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "frank-herbert__children-of-dune",
+      "title": "Children of Dune",
+      "author": "Frank Herbert",
+      "series": "Dune",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "frank-herbert__god-emperor-of-dune",
+      "title": "God Emperor of Dune",
+      "author": "Frank Herbert",
+      "series": "Dune",
+      "seriesNumber": 4,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "bram-stoker__dracula",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "classic",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "f-scott-fitzgerald__the-great-gatsby",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "classic"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "yuval-noah-harari__sapiens-a-brief-history-of-humankind",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "daniel-silva__the-cellist",
+      "title": "The Cellist",
+      "author": "Daniel Silva",
+      "series": "Gabriel Allon",
+      "seriesNumber": 21,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "daniel-silva__a-death-in-cornwall",
+      "title": "A Death in Cornwall",
+      "author": "Daniel Silva",
+      "series": "Gabriel Allon",
+      "seriesNumber": 24,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "daniel-silva__the-collector",
+      "title": "The Collector",
+      "author": "Daniel Silva",
+      "series": "Gabriel Allon",
+      "seriesNumber": 23,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "daniel-silva__portrait-of-an-unknown-woman",
+      "title": "Portrait of an Unknown Woman",
+      "author": "Daniel Silva",
+      "series": "Gabriel Allon",
+      "seriesNumber": 22,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "daniel-silva__an-inside-job",
+      "title": "An Inside Job",
+      "author": "Daniel Silva",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "charles-soule__star-wars-light-of-the-jedi",
+      "title": "Star Wars: Light of the Jedi",
+      "author": "Charles Soule",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-patterson__the-president-s-daughter",
+      "title": "The President's Daughter",
+      "author": "James Patterson",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "brian-freeman__robert-ludlum-s-the-bourne-evolution",
+      "title": "Robert Ludlum's The Bourne Evolution",
+      "author": "Brian Freeman",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ernest-cline__ready-player-one",
+      "title": "Ready Player One",
+      "author": "Ernest Cline",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "jordan-b-peterson__12-rules-for-life-an-antidote-to-chaos",
+      "title": "12 Rules for Life: An Antidote to Chaos",
+      "author": "Jordan B. Peterson",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__without-remorse",
+      "title": "Without Remorse",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__rainbow-six",
+      "title": "Rainbow Six",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__the-bear-and-the-dragon",
+      "title": "The Bear and the Dragon",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__the-teeth-of-the-tiger",
+      "title": "The Teeth of the Tiger",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__debt-of-honor",
+      "title": "Debt of Honor",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__the-sum-of-all-fears",
+      "title": "The Sum of All Fears",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__clear-and-present-danger",
+      "title": "Clear and Present Danger",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "tom-clancy__locked-on",
+      "title": "Locked On",
+      "author": "Tom Clancy",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller",
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "mark-greaney__tom-clancy-true-faith-and-allegiance",
+      "title": "Tom Clancy: True Faith and Allegiance",
+      "author": "Mark Greaney",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "mark-greaney__tom-clancy-commander-in-chief",
+      "title": "Tom Clancy: Commander-in-Chief",
+      "author": "Mark Greaney",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "marc-cameron__tom-clancy-command-and-control",
+      "title": "Tom Clancy: Command and Control",
+      "author": "Marc Cameron",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gregg-hurwitz__orphan-x",
+      "title": "Orphan X",
+      "author": "Gregg Hurwitz",
+      "series": "Orphan X",
+      "seriesNumber": 1,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gregg-hurwitz__hellbent",
+      "title": "Hellbent",
+      "author": "Gregg Hurwitz",
+      "series": "Orphan X",
+      "seriesNumber": 3,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gregg-hurwitz__prodigal-son",
+      "title": "Prodigal Son",
+      "author": "Gregg Hurwitz",
+      "series": "Orphan X",
+      "seriesNumber": 6,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gregg-hurwitz__dark-horse",
+      "title": "Dark Horse",
+      "author": "Gregg Hurwitz",
+      "series": "Orphan X",
+      "seriesNumber": 7,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gregg-hurwitz__lone-wolf",
+      "title": "Lone Wolf",
+      "author": "Gregg Hurwitz",
+      "series": "Orphan X",
+      "seriesNumber": 9,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gregg-hurwitz__nemesis",
+      "title": "Nemesis",
+      "author": "Gregg Hurwitz",
+      "series": "Orphan X",
+      "seriesNumber": 10,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "leon-uris__exodus",
+      "title": "Exodus",
+      "author": "Leon Uris",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "george-r-r-martin__a-game-of-thrones",
+      "title": "A Game of Thrones",
+      "author": "George R.R. Martin",
+      "series": "A Song of Ice and Fire",
+      "seriesNumber": 1,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "george-r-r-martin__a-clash-of-kings",
+      "title": "A Clash of Kings",
+      "author": "George R.R. Martin",
+      "series": "A Song of Ice and Fire",
+      "seriesNumber": 2,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "george-r-r-martin__a-storm-of-swords",
+      "title": "A Storm of Swords",
+      "author": "George R.R. Martin",
+      "series": "A Song of Ice and Fire",
+      "seriesNumber": 3,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "george-r-r-martin__a-feast-for-crows",
+      "title": "A Feast for Crows",
+      "author": "George R.R. Martin",
+      "series": "A Song of Ice and Fire",
+      "seriesNumber": 4,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "george-r-r-martin__a-dance-with-dragons",
+      "title": "A Dance with Dragons",
+      "author": "George R.R. Martin",
+      "series": "A Song of Ice and Fire",
+      "seriesNumber": 5,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "john-grisham__the-guardians",
+      "title": "The Guardians",
+      "author": "John Grisham",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "hugh-howey__shift",
+      "title": "Shift",
+      "author": "Hugh Howey",
+      "series": "Silo",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "hugh-howey__dust",
+      "title": "Dust",
+      "author": "Hugh Howey",
+      "series": "Silo",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-a-michener__the-source",
+      "title": "The Source",
+      "author": "James A. Michener",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "alex-michaelides__the-silent-patient",
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "amor-towles__table-for-two",
+      "title": "Table for Two",
+      "author": "Amor Towles",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "amor-towles__a-gentleman-in-moscow",
+      "title": "A Gentleman in Moscow",
+      "author": "Amor Towles",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "amor-towles__you-have-arrived-at-your-destination",
+      "title": "You Have Arrived at Your Destination",
+      "author": "Amor Towles",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__eruption",
+      "title": "Eruption",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__congo",
+      "title": "Congo",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__the-great-train-robbery",
+      "title": "The Great Train Robbery",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__state-of-fear",
+      "title": "State of Fear",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__timeline",
+      "title": "Timeline",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__the-andromeda-strain",
+      "title": "The Andromeda Strain",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "michael-crichton__sphere",
+      "title": "Sphere",
+      "author": "Michael Crichton",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-clavell__shogun",
+      "title": "Shogun",
+      "author": "James Clavell",
+      "series": "The Asian Saga",
+      "seriesNumber": 1,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-clavell__gai-jin",
+      "title": "Gai-Jin",
+      "author": "James Clavell",
+      "series": "The Asian Saga",
+      "seriesNumber": 3,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__hyperion",
+      "title": "Hyperion",
+      "author": "Dan Simmons",
+      "series": "Hyperion Cantos",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__the-fall-of-hyperion",
+      "title": "The Fall of Hyperion",
+      "author": "Dan Simmons",
+      "series": "Hyperion Cantos",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__endymion",
+      "title": "Endymion",
+      "author": "Dan Simmons",
+      "series": "Hyperion Cantos",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__the-rise-of-endymion",
+      "title": "The Rise of Endymion",
+      "author": "Dan Simmons",
+      "series": "Hyperion Cantos",
+      "seriesNumber": 4,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__ilium",
+      "title": "Ilium",
+      "author": "Dan Simmons",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__the-terror",
+      "title": "The Terror",
+      "author": "Dan Simmons",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "dan-simmons__carrion-comfort",
+      "title": "Carrion Comfort",
+      "author": "Dan Simmons",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi",
+        "horror"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "cixin-liu__the-three-body-problem",
+      "title": "The Three-Body Problem",
+      "author": "Cixin Liu",
+      "series": "Remembrance of Earth's Past",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "cixin-liu__the-dark-forest",
+      "title": "The Dark Forest",
+      "author": "Cixin Liu",
+      "series": "Remembrance of Earth's Past",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "cixin-liu__death-s-end",
+      "title": "Death's End",
+      "author": "Cixin Liu",
+      "series": "Remembrance of Earth's Past",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "walter-isaacson__benjamin-franklin-an-american-life",
+      "title": "Benjamin Franklin: An American Life",
+      "author": "Walter Isaacson",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-harris__imperium",
+      "title": "Imperium",
+      "author": "Robert Harris",
+      "series": "Cicero",
+      "seriesNumber": 1,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-harris__dictator",
+      "title": "Dictator",
+      "author": "Robert Harris",
+      "series": "Cicero",
+      "seriesNumber": 3,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-harris__act-of-oblivion",
+      "title": "Act of Oblivion",
+      "author": "Robert Harris",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-harris__pompeii",
+      "title": "Pompeii",
+      "author": "Robert Harris",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-harris__precipice",
+      "title": "Precipice",
+      "author": "Robert Harris",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "adrian-tchaikovsky__children-of-time",
+      "title": "Children of Time",
+      "author": "Adrian Tchaikovsky",
+      "series": "Children of Time",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "adrian-tchaikovsky__children-of-ruin",
+      "title": "Children of Ruin",
+      "author": "Adrian Tchaikovsky",
+      "series": "Children of Time",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "a-g-riddle__the-atlantis-gene",
+      "title": "The Atlantis Gene",
+      "author": "A.G. Riddle",
+      "series": "The Origin Mystery",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "a-g-riddle__the-atlantis-plague",
+      "title": "The Atlantis Plague",
+      "author": "A.G. Riddle",
+      "series": "The Origin Mystery",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "a-g-riddle__the-atlantis-world",
+      "title": "The Atlantis World",
+      "author": "A.G. Riddle",
+      "series": "The Origin Mystery",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "nicholas-sansbury-smith__hell-divers",
+      "title": "Hell Divers",
+      "author": "Nicholas Sansbury Smith",
+      "series": "Hell Divers",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "nicholas-sansbury-smith__the-trackers-series-box-set",
+      "title": "The Trackers Series Box Set",
+      "author": "Nicholas Sansbury Smith",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "blake-crouch__recursion",
+      "title": "Recursion",
+      "author": "Blake Crouch",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "blake-crouch__dark-matter",
+      "title": "Dark Matter",
+      "author": "Blake Crouch",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "john-le-carr__tinker-tailor-soldier-spy",
+      "title": "Tinker, Tailor, Soldier, Spy",
+      "author": "John le Carré",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "john-le-carr__the-night-manager",
+      "title": "The Night Manager",
+      "author": "John le Carré",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "vince-flynn__code-red",
+      "title": "Code Red",
+      "author": "Vince Flynn",
+      "series": "Mitch Rapp",
+      "seriesNumber": 22,
+      "genres": [
+        "espionage",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "vince-flynn__oath-of-loyalty",
+      "title": "Oath of Loyalty",
+      "author": "Vince Flynn",
+      "series": "Mitch Rapp",
+      "seriesNumber": 21,
+      "genres": [
+        "espionage",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "vince-flynn__pursuit-of-honor",
+      "title": "Pursuit of Honor",
+      "author": "Vince Flynn",
+      "series": "Mitch Rapp",
+      "seriesNumber": 12,
+      "genres": [
+        "espionage",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "vince-flynn__memorial-day",
+      "title": "Memorial Day",
+      "author": "Vince Flynn",
+      "series": "Mitch Rapp",
+      "seriesNumber": 7,
+      "genres": [
+        "espionage",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "vince-flynn__capture-or-kill",
+      "title": "Capture or Kill",
+      "author": "Vince Flynn",
+      "series": "Mitch Rapp",
+      "seriesNumber": 23,
+      "genres": [
+        "espionage",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "pierce-brown__golden-son",
+      "title": "Golden Son",
+      "author": "Pierce Brown",
+      "series": "Red Rising",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "pierce-brown__morning-star",
+      "title": "Morning Star",
+      "author": "Pierce Brown",
+      "series": "Red Rising",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "pierce-brown__iron-gold",
+      "title": "Iron Gold",
+      "author": "Pierce Brown",
+      "series": "Red Rising",
+      "seriesNumber": 4,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "pierce-brown__dark-age",
+      "title": "Dark Age",
+      "author": "Pierce Brown",
+      "series": "Red Rising",
+      "seriesNumber": 5,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "pierce-brown__light-bringer",
+      "title": "Light Bringer",
+      "author": "Pierce Brown",
+      "series": "Red Rising",
+      "seriesNumber": 6,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "brandon-sanderson__the-way-of-kings",
+      "title": "The Way of Kings",
+      "author": "Brandon Sanderson",
+      "series": "The Stormlight Archive",
+      "seriesNumber": 1,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "brandon-sanderson__words-of-radiance",
+      "title": "Words of Radiance",
+      "author": "Brandon Sanderson",
+      "series": "The Stormlight Archive",
+      "seriesNumber": 2,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "brandon-sanderson__oathbringer",
+      "title": "Oathbringer",
+      "author": "Brandon Sanderson",
+      "series": "The Stormlight Archive",
+      "seriesNumber": 3,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "brandon-sanderson__wind-and-truth",
+      "title": "Wind and Truth",
+      "author": "Brandon Sanderson",
+      "series": "The Stormlight Archive",
+      "seriesNumber": 5,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-jordan__the-dragon-reborn",
+      "title": "The Dragon Reborn",
+      "author": "Robert Jordan",
+      "series": "The Wheel of Time",
+      "seriesNumber": 3,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-jordan__the-fires-of-heaven",
+      "title": "The Fires of Heaven",
+      "author": "Robert Jordan",
+      "series": "The Wheel of Time",
+      "seriesNumber": 5,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "joe-abercrombie__the-blade-itself",
+      "title": "The Blade Itself",
+      "author": "Joe Abercrombie",
+      "series": "The First Law",
+      "seriesNumber": 1,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "joe-abercrombie__before-they-are-hanged",
+      "title": "Before They Are Hanged",
+      "author": "Joe Abercrombie",
+      "series": "The First Law",
+      "seriesNumber": 2,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "joe-abercrombie__last-argument-of-kings",
+      "title": "Last Argument of Kings",
+      "author": "Joe Abercrombie",
+      "series": "The First Law",
+      "seriesNumber": 3,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "brad-thor__the-lions-of-lucerne",
+      "title": "The Lions of Lucerne",
+      "author": "Brad Thor",
+      "series": "Scot Harvath",
+      "seriesNumber": 1,
+      "genres": [
+        "thriller",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__columbus-day",
+      "title": "Columbus Day",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__specops",
+      "title": "SpecOps",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__paradise",
+      "title": "Paradise",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__black-ops",
+      "title": "Black Ops",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 4,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__zero-hour",
+      "title": "Zero Hour",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 5,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__mavericks",
+      "title": "Mavericks",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 6,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__renegades",
+      "title": "Renegades",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 7,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "craig-alanson__breakaway",
+      "title": "Breakaway",
+      "author": "Craig Alanson",
+      "series": "Expeditionary Force",
+      "seriesNumber": 12,
+      "genres": [
+        "scifi",
+        "military-thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "bradley-wright__the-secret-weapon",
+      "title": "The Secret Weapon",
+      "author": "Bradley Wright",
+      "series": "Alexander King",
+      "seriesNumber": 1,
+      "genres": [
+        "thriller"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-s-a-corey__caliban-s-war",
+      "title": "Caliban's War",
+      "author": "James S.A. Corey",
+      "series": "The Expanse",
+      "seriesNumber": 2,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-s-a-corey__abaddon-s-gate",
+      "title": "Abaddon's Gate",
+      "author": "James S.A. Corey",
+      "series": "The Expanse",
+      "seriesNumber": 3,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-s-a-corey__cibola-burn",
+      "title": "Cibola Burn",
+      "author": "James S.A. Corey",
+      "series": "The Expanse",
+      "seriesNumber": 4,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "james-s-a-corey__the-mercy-of-gods",
+      "title": "The Mercy of Gods",
+      "author": "James S.A. Corey",
+      "series": "The Captive's War",
+      "seriesNumber": 1,
+      "genres": [
+        "scifi"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "barack-obama__a-promised-land",
+      "title": "A Promised Land",
+      "author": "Barack Obama",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "matt-haig__the-midnight-library",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "matt-haig__the-life-impossible",
+      "title": "The Life Impossible",
+      "author": "Matt Haig",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "mark-helprin__winter-s-tale",
+      "title": "Winter's Tale",
+      "author": "Mark Helprin",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ian-fleming__moonraker",
+      "title": "Moonraker",
+      "author": "Ian Fleming",
+      "series": "James Bond",
+      "seriesNumber": 3,
+      "genres": [
+        "espionage"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "bernard-cornwell__the-winter-king",
+      "title": "The Winter King",
+      "author": "Bernard Cornwell",
+      "series": "The Warlord Chronicles",
+      "seriesNumber": 1,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ernest-hemingway__for-whom-the-bell-tolls",
+      "title": "For Whom the Bell Tolls",
+      "author": "Ernest Hemingway",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "classic"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "gabriel-garc-a-m-rquez__one-hundred-years-of-solitude",
+      "title": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary",
+        "classic"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "herman-wouk__the-winds-of-war",
+      "title": "The Winds of War",
+      "author": "Herman Wouk",
+      "series": "The Henry Family",
+      "seriesNumber": 1,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "herman-wouk__war-and-remembrance",
+      "title": "War and Remembrance",
+      "author": "Herman Wouk",
+      "series": "The Henry Family",
+      "seriesNumber": 2,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "flavius-josephus__the-jewish-war",
+      "title": "The Jewish War",
+      "author": "Flavius Josephus",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "mary-beard__emperor-of-rome-ruling-the-ancient-roman-world",
+      "title": "Emperor of Rome: Ruling the Ancient Roman World",
+      "author": "Mary Beard",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "nonfiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "robert-graves__i-claudius",
+      "title": "I, Claudius",
+      "author": "Robert Graves",
+      "series": "Claudius",
+      "seriesNumber": 1,
+      "genres": [
+        "historical-fiction",
+        "classic"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "rebecca-yarros__fourth-wing",
+      "title": "Fourth Wing",
+      "author": "Rebecca Yarros",
+      "series": "The Empyrean",
+      "seriesNumber": 1,
+      "genres": [
+        "fantasy"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "percival-everett__james",
+      "title": "James",
+      "author": "Percival Everett",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "literary"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "ayn-rand__the-fountainhead",
+      "title": "The Fountainhead",
+      "author": "Ayn Rand",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "classic"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    },
+    {
+      "id": "edward-rutherfurd__paris-the-novel",
+      "title": "Paris: The Novel",
+      "author": "Edward Rutherfurd",
+      "series": null,
+      "seriesNumber": null,
+      "genres": [
+        "historical-fiction"
+      ],
+      "status": "owned",
+      "source": "audible-export-2026-05",
+      "addedAt": "2026-05-29"
+    }
+  ]
+}
