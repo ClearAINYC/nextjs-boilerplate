@@ -8,6 +8,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(__dirname, "..", "data");
 export const LIBRARY_PATH = join(DATA_DIR, "library.json");
 export const CATALOG_PATH = join(DATA_DIR, "catalog.json");
+export const PREFERENCES_PATH = join(DATA_DIR, "preferences.json");
 
 export function loadLibrary() {
   return JSON.parse(readFileSync(LIBRARY_PATH, "utf8"));
@@ -15,6 +16,14 @@ export function loadLibrary() {
 
 export function loadCatalog() {
   return JSON.parse(readFileSync(CATALOG_PATH, "utf8"));
+}
+
+export function loadPreferences() {
+  try {
+    return JSON.parse(readFileSync(PREFERENCES_PATH, "utf8"));
+  } catch {
+    return { excludeFemaleAuthors: false, femaleAuthors: [], genreBoosts: {} };
+  }
 }
 
 // Normalized title key for dedup/ownership checks. Strips subtitles, punctuation,

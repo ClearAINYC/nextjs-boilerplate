@@ -81,6 +81,16 @@
     ],
     "Andy Weir": [
       { "title": "The Martian", "genres": ["scifi"], "reason": "His debut, in case you don't already have it." }
+    ],
+    "Edward Rutherfurd": [
+      { "title": "London: The Novel", "genres": ["historical-fiction"], "reason": "Same sweeping city-saga formula as Paris." },
+      { "title": "Sarum: The Novel of England", "genres": ["historical-fiction"], "reason": "His epic that started the city-saga style." }
+    ],
+    "Herman Wouk": [
+      { "title": "The Caine Mutiny", "genres": ["historical-fiction"], "reason": "Wouk's Pulitzer-winning WWII naval classic." }
+    ],
+    "Leon Uris": [
+      { "title": "Trinity", "genres": ["historical-fiction"], "reason": "His sweeping Irish epic, after Exodus." }
     ]
   },
   "related": [
@@ -96,6 +106,12 @@
     { "title": "Nexus", "author": "Yuval Noah Harari", "genres": ["nonfiction"], "reason": "His latest, after Sapiens." },
     { "title": "I Am Pilgrim", "author": "Terry Hayes", "genres": ["espionage", "thriller"], "reason": "Epic standalone spy thriller for the Rapp/Ryker crowd." },
     { "title": "The Power of the Dog", "author": "Don Winslow", "genres": ["thriller"], "reason": "Sprawling crime epic for Clancy/Carr readers." },
-    { "title": "11/22/63", "author": "Stephen King", "genres": ["scifi", "historical-fiction"], "reason": "King time-travel epic, in case it's not on the shelf." }
+    { "title": "11/22/63", "author": "Stephen King", "genres": ["scifi", "historical-fiction"], "reason": "King time-travel epic, in case it's not on the shelf." },
+    { "title": "Master and Commander", "author": "Patrick O'Brian", "genres": ["historical-fiction"], "reason": "The Aubrey-Maturin naval saga — catnip for historical-epic readers." },
+    { "title": "Emperor: The Gates of Rome", "author": "Conn Iggulden", "genres": ["historical-fiction"], "reason": "Rome series in the vein of your Harris/Graves shelf." },
+    { "title": "Roman Blood", "author": "Steven Saylor", "genres": ["historical-fiction", "thriller"], "reason": "Roma Sub Rosa mysteries set in ancient Rome." },
+    { "title": "Under the Eagle", "author": "Simon Scarrow", "genres": ["historical-fiction", "military-thriller"], "reason": "Roman-legion adventure series, fast and propulsive." },
+    { "title": "Dissolution", "author": "C.J. Sansom", "genres": ["historical-fiction", "thriller"], "reason": "Tudor-era Shardlake mysteries; great for Follett readers." },
+    { "title": "Azincourt", "author": "Bernard Cornwell", "genres": ["historical-fiction"], "reason": "Standalone Agincourt epic if you want more Cornwell beyond a series." }
   ]
 }

@@ -6,6 +6,21 @@ your actual taste. No build step, no dependencies — plain Node ESM.
 
 ## Quick start
 
+### Web UI (visualize recommendations)
+
+From the repo root:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open **http://localhost:3000/recommendations**. The page reads your library
+live and renders the ranked picks grouped by tier, with your active preferences
+shown at the top.
+
+### CLI
+
 ```bash
 cd book-recommender
 
@@ -46,6 +61,46 @@ node cli.mjs add --title "The Gray Man" --author "Mark Greaney" --genre military
    (gap > author > related), series/author affinity, and genre fit.
 5. **Refresh loop** (`cli.mjs recommend`) — re-run any time; as the library grows,
    gaps close and fresh recommendations surface.
+
+## Preferences
+
+`data/preferences.json` controls filtering and weighting:
+
+- `excludeFemaleAuthors` (`true`) — drops any recommendation whose author is in
+  `femaleAuthors`. Extend that list as needed; it never affects books you own,
+  only what gets recommended.
+- `genreBoosts` — points added to a candidate's score per matching genre.
+  Currently `historical-fiction: 70`, which pushes historical fiction to the top.
+
+Both the web UI and `node cli.mjs recommend` honor these.
+
+## Email me when my authors release a new book
+
+`scripts/check-new-releases.mjs` queries Google Books for the newest titles by
+each author in your library (honoring `excludeFemaleAuthors`), flags recent
+releases you don't already own, and writes an email body. The scheduled workflow
+`.github/workflows/new-release-email.yml` runs it **weekly** and emails you.
+
+Run it manually any time from the repo's **Actions tab → "New book release email"
+→ Run workflow**, or locally:
+
+```bash
+node book-recommender/scripts/check-new-releases.mjs --days 200
+```
+
+**One-time setup** — add these repository secrets (Settings → Secrets and
+variables → Actions):
+
+| Secret | What it is |
+| --- | --- |
+| `MAIL_USERNAME` | the Gmail address that sends the email |
+| `MAIL_PASSWORD` | a Gmail **App Password** (not your normal password) |
+| `MAIL_TO` | where to send it (e.g. `dmanopla91@gmail.com`) |
+| `GOOGLE_BOOKS_API_KEY` | *optional* — raises the Google Books rate limit |
+
+Until those secrets exist the workflow runs the check but the send step is
+skipped. A `data/seen-releases.json` cache prevents repeat notifications and is
+committed back after each run.
 
 ## Extending the catalog
 

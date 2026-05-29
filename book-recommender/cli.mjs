@@ -9,7 +9,7 @@
 //
 // `add` maintains the database: every book you tell it about is appended to
 // data/library.json, which then feeds future recommendations.
-import { loadLibrary, loadCatalog, addBook, saveLibrary } from "./lib/db.mjs";
+import { loadLibrary, loadCatalog, loadPreferences, addBook, saveLibrary } from "./lib/db.mjs";
 import { buildProfile } from "./lib/profile.mjs";
 import { recommend, tiers } from "./lib/recommend.mjs";
 
@@ -83,9 +83,16 @@ function cmdAdd() {
 function cmdRecommend() {
   const lib = loadLibrary();
   const catalog = loadCatalog();
+  const prefs = loadPreferences();
   const limit = flags.limit ? Number(flags.limit) : 20;
-  const { recommendations, totalCandidates } = recommend(lib, catalog, { limit });
-  console.log(`\nDownload-now recommendations  (${recommendations.length} of ${totalCandidates} candidates)\n`);
+  const { recommendations, totalCandidates, filtered } = recommend(lib, catalog, prefs, { limit });
+  console.log(`\nDownload-now recommendations  (${recommendations.length} of ${totalCandidates} candidates)`);
+  const notes = [];
+  if (prefs.excludeFemaleAuthors) notes.push(`excluded ${filtered.female} female-author pick(s)`);
+  const boosts = Object.keys(prefs.genreBoosts || {});
+  if (boosts.length) notes.push(`boosting: ${boosts.join(", ")}`);
+  if (notes.length) console.log(`Preferences: ${notes.join("; ")}`);
+  console.log("");
   const grouped = tiers(recommendations);
   for (const [tier, recs] of Object.entries(grouped)) {
     if (!recs.length) continue;

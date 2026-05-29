@@ -1,0 +1,20 @@
+{
+  "_comment": "Recommendation preferences. excludeFemaleAuthors drops any candidate whose author is listed in femaleAuthors. genreBoosts adds the given points to a candidate's score for each matching genre (used to surface favored genres higher).",
+  "excludeFemaleAuthors": true,
+  "femaleAuthors": [
+    "Mary Beard",
+    "Rebecca Yarros",
+    "Ayn Rand",
+    "Suzanne Collins",
+    "Hilary Mantel",
+    "Philippa Gregory",
+    "Kristin Hannah",
+    "Madeline Miller",
+    "Geraldine Brooks",
+    "Kate Quinn"
+  ],
+  "genreBoosts": {
+    "historical-fiction": 70
+  },
+  "notifyEmail": "dmanopla91@gmail.com"
+}
