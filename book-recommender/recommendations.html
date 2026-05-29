@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Next Listen — Book Recommendations</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#09090b; color:#e4e4e7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height:1.5; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 80px; }
+  header h1 { font-size: 30px; margin: 0 0 6px; letter-spacing:-.02em; }
+  header p.sub { color:#a1a1aa; margin:0 0 18px; font-size:14px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .chip { font-size:12px; background:#18181b; border:1px solid #27272a; color:#d4d4d8;
+    border-radius:999px; padding:4px 11px; }
+  .prefs { font-size:12.5px; color:#a1a1aa; background:#101013; border:1px solid #27272a;
+    border-radius:10px; padding:10px 12px; margin-bottom:32px; }
+  .prefs b { color:#e4e4e7; font-weight:600; }
+  section { margin-bottom:34px; }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.09em; color:#71717a;
+    margin:0 0 14px; font-weight:600; }
+  ul.cards { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+  .card { display:flex; gap:14px; align-items:flex-start; background:#131316;
+    border:1px solid #27272a; border-radius:12px; padding:14px 16px; }
+  .score { flex:none; min-width:38px; text-align:center; font-weight:700; font-size:14px;
+    color:var(--c); background:color-mix(in srgb, var(--c) 14%, transparent);
+    border:1px solid color-mix(in srgb, var(--c) 35%, transparent);
+    border-radius:8px; padding:6px 4px; margin-top:2px; }
+  .meta { min-width:0; }
+  .title { margin:0; font-weight:600; color:#fafafa; font-size:15.5px; }
+  .series { font-weight:400; font-size:12px; color:#71717a; margin-left:6px; }
+  .author { margin:1px 0 0; font-size:13.5px; color:#a1a1aa; }
+  .reason { margin:5px 0 0; font-size:13px; color:#8b8b93; }
+  footer { margin-top:40px; padding-top:20px; border-top:1px solid #27272a;
+    font-size:12px; color:#52525b; }
+  code { background:#18181b; padding:2px 6px; border-radius:5px; color:#a1a1aa; font-size:11.5px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Your Next Listen</h1>
+      <p class="sub">63 picks from 63 candidates, built from your library of 199 books · generated 2026-05-29</p>
+      <div class="chips"><span class="chip">scifi · 1.00</span><span class="chip">thriller · 0.56</span><span class="chip">military-thriller · 0.49</span><span class="chip">horror · 0.46</span><span class="chip">historical-fiction · 0.43</span><span class="chip">espionage · 0.39</span><span class="chip">fantasy · 0.26</span><span class="chip">literary · 0.13</span></div>
+      <div class="prefs"><b>Preferences:</b> excluding female authors (1 hidden) · boosting historical-fiction</div>
+    </header>
+    <section>
+      <h2>Finish series you own (gap-fill)</h2>
+      <ul class="cards"><li class="card">
+          <span class="score" style="--c:#34d399">241</span>
+          <div class="meta">
+            <p class="title">The Evening and the Morning <span class="series">Kingsbridge #-1</span></p>
+            <p class="author">Ken Follett</p>
+            <p class="reason">You own 5 books in Kingsbridge but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">221</span>
+          <div class="meta">
+            <p class="title">Armageddon <span class="series">Expeditionary Force #8</span></p>
+            <p class="author">Craig Alanson</p>
+            <p class="reason">You own 8 books in Expeditionary Force but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">221</span>
+          <div class="meta">
+            <p class="title">Valkyrie <span class="series">Expeditionary Force #9</span></p>
+            <p class="author">Craig Alanson</p>
+            <p class="reason">You own 8 books in Expeditionary Force but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">205</span>
+          <div class="meta">
+            <p class="title">Conspirata <span class="series">Cicero #2</span></p>
+            <p class="author">Robert Harris</p>
+            <p class="reason">You own 2 books in Cicero but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">193</span>
+          <div class="meta">
+            <p class="title">Fall of Giants <span class="series">The Century Trilogy #1</span></p>
+            <p class="author">Ken Follett</p>
+            <p class="reason">You own 1 book in The Century Trilogy but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">193</span>
+          <div class="meta">
+            <p class="title">Winter of the World <span class="series">The Century Trilogy #2</span></p>
+            <p class="author">Ken Follett</p>
+            <p class="reason">You own 1 book in The Century Trilogy but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">186</span>
+          <div class="meta">
+            <p class="title">The Nowhere Man <span class="series">Orphan X #2</span></p>
+            <p class="author">Gregg Hurwitz</p>
+            <p class="reason">You own 6 books in Orphan X but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">186</span>
+          <div class="meta">
+            <p class="title">Out of the Dark <span class="series">Orphan X #4</span></p>
+            <p class="author">Gregg Hurwitz</p>
+            <p class="reason">You own 6 books in Orphan X but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">186</span>
+          <div class="meta">
+            <p class="title">Into the Fire <span class="series">Orphan X #5</span></p>
+            <p class="author">Gregg Hurwitz</p>
+            <p class="reason">You own 6 books in Orphan X but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">185</span>
+          <div class="meta">
+            <p class="title">Red Rising <span class="series">Red Rising #1</span></p>
+            <p class="author">Pierce Brown</p>
+            <p class="reason">You own 5 books in Red Rising but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">173</span>
+          <div class="meta">
+            <p class="title">Heretics of Dune <span class="series">Dune #5</span></p>
+            <p class="author">Frank Herbert</p>
+            <p class="reason">You own 4 books in Dune but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">173</span>
+          <div class="meta">
+            <p class="title">Chapterhouse: Dune <span class="series">Dune #6</span></p>
+            <p class="author">Frank Herbert</p>
+            <p class="reason">You own 4 books in Dune but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">172</span>
+          <div class="meta">
+            <p class="title">American Assassin <span class="series">Mitch Rapp #1</span></p>
+            <p class="author">Vince Flynn</p>
+            <p class="reason">You own 5 books in Mitch Rapp but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">172</span>
+          <div class="meta">
+            <p class="title">Kill Shot <span class="series">Mitch Rapp #2</span></p>
+            <p class="author">Vince Flynn</p>
+            <p class="reason">You own 5 books in Mitch Rapp but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">172</span>
+          <div class="meta">
+            <p class="title">Transfer of Power <span class="series">Mitch Rapp #3</span></p>
+            <p class="author">Vince Flynn</p>
+            <p class="reason">You own 5 books in Mitch Rapp but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">161</span>
+          <div class="meta">
+            <p class="title">Leviathan Wakes <span class="series">The Expanse #1</span></p>
+            <p class="author">James S.A. Corey</p>
+            <p class="reason">You own 3 books in The Expanse but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">161</span>
+          <div class="meta">
+            <p class="title">Nemesis Games <span class="series">The Expanse #5</span></p>
+            <p class="author">James S.A. Corey</p>
+            <p class="reason">You own 3 books in The Expanse but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">161</span>
+          <div class="meta">
+            <p class="title">Babylon's Ashes <span class="series">The Expanse #6</span></p>
+            <p class="author">James S.A. Corey</p>
+            <p class="reason">You own 3 books in The Expanse but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">160</span>
+          <div class="meta">
+            <p class="title">True Believer <span class="series">Terminal List #2</span></p>
+            <p class="author">Jack Carr</p>
+            <p class="reason">You own 4 books in Terminal List but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">160</span>
+          <div class="meta">
+            <p class="title">In the Blood <span class="series">Terminal List #5</span></p>
+            <p class="author">Jack Carr</p>
+            <p class="reason">You own 4 books in Terminal List but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">160</span>
+          <div class="meta">
+            <p class="title">Only the Dead <span class="series">Terminal List #6</span></p>
+            <p class="author">Jack Carr</p>
+            <p class="reason">You own 4 books in Terminal List but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">155</span>
+          <div class="meta">
+            <p class="title">Rhythm of War <span class="series">The Stormlight Archive #4</span></p>
+            <p class="author">Brandon Sanderson</p>
+            <p class="reason">You own 4 books in The Stormlight Archive but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">150</span>
+          <div class="meta">
+            <p class="title">The Persian Gamble <span class="series">Marcus Ryker #2</span></p>
+            <p class="author">Joel C. Rosenberg</p>
+            <p class="reason">You own 3 books in Marcus Ryker but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">150</span>
+          <div class="meta">
+            <p class="title">The Libyan Diversion <span class="series">Marcus Ryker #5</span></p>
+            <p class="author">Joel C. Rosenberg</p>
+            <p class="reason">You own 3 books in Marcus Ryker but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">149</span>
+          <div class="meta">
+            <p class="title">Wool <span class="series">Silo #1</span></p>
+            <p class="author">Hugh Howey</p>
+            <p class="reason">You own 2 books in Silo but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">149</span>
+          <div class="meta">
+            <p class="title">Children of Memory <span class="series">Children of Time #3</span></p>
+            <p class="author">Adrian Tchaikovsky</p>
+            <p class="reason">You own 2 books in Children of Time but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">131</span>
+          <div class="meta">
+            <p class="title">The Eye of the World <span class="series">The Wheel of Time #1</span></p>
+            <p class="author">Robert Jordan</p>
+            <p class="reason">You own 2 books in The Wheel of Time but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">131</span>
+          <div class="meta">
+            <p class="title">The Great Hunt <span class="series">The Wheel of Time #2</span></p>
+            <p class="author">Robert Jordan</p>
+            <p class="reason">You own 2 books in The Wheel of Time but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">131</span>
+          <div class="meta">
+            <p class="title">The Shadow Rising <span class="series">The Wheel of Time #4</span></p>
+            <p class="author">Robert Jordan</p>
+            <p class="reason">You own 2 books in The Wheel of Time but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">119</span>
+          <div class="meta">
+            <p class="title">Sword of Destiny <span class="series">The Witcher #2</span></p>
+            <p class="author">Andrzej Sapkowski</p>
+            <p class="reason">You own 1 book in The Witcher but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">119</span>
+          <div class="meta">
+            <p class="title">Blood of Elves <span class="series">The Witcher #3</span></p>
+            <p class="author">Andrzej Sapkowski</p>
+            <p class="reason">You own 1 book in The Witcher but not this volume.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#34d399">119</span>
+          <div class="meta">
+            <p class="title">Time of Contempt <span class="series">The Witcher #4</span></p>
+            <p class="author">Andrzej Sapkowski</p>
+            <p class="reason">You own 1 book in The Witcher but not this volume.</p>
+          </div>
+        </li></ul>
+    </section><section>
+      <h2>More from authors you read</h2>
+      <ul class="cards"><li class="card">
+          <span class="score" style="--c:#38bdf8">164</span>
+          <div class="meta">
+            <p class="title">Fatherland </p>
+            <p class="author">Robert Harris</p>
+            <p class="reason">His breakout alternate-history thriller.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">149</span>
+          <div class="meta">
+            <p class="title">Tai-Pan <span class="series">The Asian Saga</span></p>
+            <p class="author">James Clavell</p>
+            <p class="reason">More Asian Saga after Shogun and Gai-Jin.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">149</span>
+          <div class="meta">
+            <p class="title">Noble House <span class="series">The Asian Saga</span></p>
+            <p class="author">James Clavell</p>
+            <p class="reason">The fan-favorite Asian Saga doorstopper.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">149</span>
+          <div class="meta">
+            <p class="title">The Caine Mutiny </p>
+            <p class="author">Herman Wouk</p>
+            <p class="reason">Wouk's Pulitzer-winning WWII naval classic.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">145</span>
+          <div class="meta">
+            <p class="title">Hawaii </p>
+            <p class="author">James A. Michener</p>
+            <p class="reason">Sweeping multi-generational epic like The Source.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">145</span>
+          <div class="meta">
+            <p class="title">Texas </p>
+            <p class="author">James A. Michener</p>
+            <p class="reason">Another Michener saga in the same mold.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">145</span>
+          <div class="meta">
+            <p class="title">The Last Kingdom <span class="series">The Saxon Stories</span></p>
+            <p class="author">Bernard Cornwell</p>
+            <p class="reason">His most popular series; natural pivot from The Winter King.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">145</span>
+          <div class="meta">
+            <p class="title">London: The Novel </p>
+            <p class="author">Edward Rutherfurd</p>
+            <p class="reason">Same sweeping city-saga formula as Paris.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">145</span>
+          <div class="meta">
+            <p class="title">Sarum: The Novel of England </p>
+            <p class="author">Edward Rutherfurd</p>
+            <p class="reason">His epic that started the city-saga style.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">145</span>
+          <div class="meta">
+            <p class="title">Trinity </p>
+            <p class="author">Leon Uris</p>
+            <p class="reason">His sweeping Irish epic, after Exodus.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">94</span>
+          <div class="meta">
+            <p class="title">Conclave </p>
+            <p class="author">Robert Harris</p>
+            <p class="reason">Tight Vatican thriller, recently filmed.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">93</span>
+          <div class="meta">
+            <p class="title">Upgrade </p>
+            <p class="author">Blake Crouch</p>
+            <p class="reason">His latest high-concept thriller after Recursion and Dark Matter.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">83</span>
+          <div class="meta">
+            <p class="title">Mistborn: The Final Empire <span class="series">Mistborn</span></p>
+            <p class="author">Brandon Sanderson</p>
+            <p class="reason">Sanderson's other flagship series; you own all of Stormlight but no Mistborn.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">80</span>
+          <div class="meta">
+            <p class="title">The Gray Man <span class="series">Court Gentry</span></p>
+            <p class="author">Mark Greaney</p>
+            <p class="reason">Greaney's own franchise; you read his Clancy continuations.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">79</span>
+          <div class="meta">
+            <p class="title">Best Served Cold </p>
+            <p class="author">Joe Abercrombie</p>
+            <p class="reason">Standalone in the First Law world after the original trilogy.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#38bdf8">79</span>
+          <div class="meta">
+            <p class="title">A Little Hatred <span class="series">The Age of Madness</span></p>
+            <p class="author">Joe Abercrombie</p>
+            <p class="reason">Next First Law trilogy; you finished the original three.</p>
+          </div>
+        </li></ul>
+    </section><section>
+      <h2>New authors that fit your taste</h2>
+      <ul class="cards"><li class="card">
+          <span class="score" style="--c:#a78bfa">127</span>
+          <div class="meta">
+            <p class="title">11/22/63 </p>
+            <p class="author">Stephen King</p>
+            <p class="reason">King time-travel epic, in case it's not on the shelf.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">116</span>
+          <div class="meta">
+            <p class="title">Roman Blood </p>
+            <p class="author">Steven Saylor</p>
+            <p class="reason">Roma Sub Rosa mysteries set in ancient Rome.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">116</span>
+          <div class="meta">
+            <p class="title">Dissolution </p>
+            <p class="author">C.J. Sansom</p>
+            <p class="reason">Tudor-era Shardlake mysteries; great for Follett readers.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">114</span>
+          <div class="meta">
+            <p class="title">Under the Eagle </p>
+            <p class="author">Simon Scarrow</p>
+            <p class="reason">Roman-legion adventure series, fast and propulsive.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">113</span>
+          <div class="meta">
+            <p class="title">Master and Commander </p>
+            <p class="author">Patrick O'Brian</p>
+            <p class="reason">The Aubrey-Maturin naval saga — catnip for historical-epic readers.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">113</span>
+          <div class="meta">
+            <p class="title">Emperor: The Gates of Rome </p>
+            <p class="author">Conn Iggulden</p>
+            <p class="reason">Rome series in the vein of your Harris/Graves shelf.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">113</span>
+          <div class="meta">
+            <p class="title">Azincourt </p>
+            <p class="author">Bernard Cornwell</p>
+            <p class="reason">Standalone Agincourt epic if you want more Cornwell beyond a series.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">57</span>
+          <div class="meta">
+            <p class="title">Old Man's War </p>
+            <p class="author">John Scalzi</p>
+            <p class="reason">Accessible military SF in the Expeditionary Force / Expanse lane.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">57</span>
+          <div class="meta">
+            <p class="title">A Fire Upon the Deep </p>
+            <p class="author">Vernor Vinge</p>
+            <p class="reason">Big-idea space opera for Hyperion / Three-Body fans.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">46</span>
+          <div class="meta">
+            <p class="title">I Am Pilgrim </p>
+            <p class="author">Terry Hayes</p>
+            <p class="reason">Epic standalone spy thriller for the Rapp/Ryker crowd.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">46</span>
+          <div class="meta">
+            <p class="title">The Power of the Dog </p>
+            <p class="author">Don Winslow</p>
+            <p class="reason">Sprawling crime epic for Clancy/Carr readers.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">39</span>
+          <div class="meta">
+            <p class="title">The Lies of Locke Lamora </p>
+            <p class="author">Scott Lynch</p>
+            <p class="reason">Heist-driven epic fantasy for First Law / ASOIAF readers.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">39</span>
+          <div class="meta">
+            <p class="title">The Name of the Wind </p>
+            <p class="author">Patrick Rothfuss</p>
+            <p class="reason">Cornerstone epic fantasy if you somehow missed it.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">35</span>
+          <div class="meta">
+            <p class="title">The Splendid and the Vile </p>
+            <p class="author">Erik Larson</p>
+            <p class="reason">Narrative WWII history pairing with your Wouk/Follett shelf.</p>
+          </div>
+        </li><li class="card">
+          <span class="score" style="--c:#a78bfa">35</span>
+          <div class="meta">
+            <p class="title">Nexus </p>
+            <p class="author">Yuval Noah Harari</p>
+            <p class="reason">His latest, after Sapiens.</p>
+          </div>
+        </li></ul>
+    </section>
+    <footer>
+      Self-contained file — no internet needed. Regenerate after adding books with
+      <code>node book-recommender/scripts/build-page.mjs</code>.
+    </footer>
+  </div>
+</body>
+</html>
