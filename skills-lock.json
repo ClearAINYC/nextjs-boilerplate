@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "voice-audio-engineer": {
+      "source": "erichowens/some_claude_skills",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/voice-audio-engineer/SKILL.md",
+      "computedHash": "ea4ee88f49b1d1f9a5593a51214e9439438fd071c7ccd9edb3f301fbd2cbb363"
+    }
+  }
+}
